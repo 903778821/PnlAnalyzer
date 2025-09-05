@@ -1,0 +1,298 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IAerodromeClPool.sol": {
+      "lastModificationDate": 1751948852423,
+      "contentHash": "34bc41966002ead36732df1401c0fa22",
+      "sourceName": "contracts/interfaces/IAerodromeClPool.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.5.0"
+      ],
+      "artifacts": [
+        "ICLPool"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\Lock.sol": {
+      "lastModificationDate": 1751945849807,
+      "contentHash": "7eee587c347fe6b1de50c96688cb9477",
+      "sourceName": "contracts/Lock.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.28"
+      ],
+      "artifacts": [
+        "Lock"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IAlgebraPool.sol": {
+      "lastModificationDate": 1751961970772,
+      "contentHash": "2fbea87f62cfbd2cd0ca7e32f5d75edf",
+      "sourceName": "contracts/interfaces/IAlgebraPool.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.5.0"
+      ],
+      "artifacts": [
+        "IAlgebraPool"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IPancakeV3Pool.sol": {
+      "lastModificationDate": 1751959333818,
+      "contentHash": "cfb648ef231450df371c93ef32f1d3ab",
+      "sourceName": "contracts/interfaces/IPancakeV3Pool.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.5.0"
+      ],
+      "artifacts": [
+        "IPancakeV3Pool"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IUniswapV3Pool.sol": {
+      "lastModificationDate": 1751959488351,
+      "contentHash": "4897271a50409492fefdef9d23394eca",
+      "sourceName": "contracts/interfaces/IUniswapV3Pool.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.5.0"
+      ],
+      "artifacts": [
+        "IUniswapV3Pool"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IUniswapV4PoolManager.sol": {
+      "lastModificationDate": 1751962055061,
+      "contentHash": "321c447e285fe41aeeacbbc716239a06",
+      "sourceName": "contracts/interfaces/IUniswapV4PoolManager.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "IERC6909Claims",
+        "IExtsload",
+        "IExttload",
+        "IHooks",
+        "IPoolManager",
+        "IProtocolFees"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IVelodromeClPool.sol": {
+      "lastModificationDate": 1751959817248,
+      "contentHash": "34bc41966002ead36732df1401c0fa22",
+      "sourceName": "contracts/interfaces/IVelodromeClPool.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        ">=0.5.0"
+      ],
+      "artifacts": [
+        "ICLPool"
+      ]
+    },
+    "D:\\2-windsurf\\evm_lp_bot_analyzer\\contracts\\interfaces\\IERC20.sol": {
+      "lastModificationDate": 1752034236993,
+      "contentHash": "fd53a3e83edb30693dd245fd1122802f",
+      "sourceName": "contracts/interfaces/IERC20.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "IERC20"
+      ]
+    }
+  }
+}
